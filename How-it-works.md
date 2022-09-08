@@ -64,8 +64,9 @@ The repository is used to hide the details of the data source behind an interfac
 ![repos](https://user-images.githubusercontent.com/62856922/189145788-d6be2a3f-f7d2-4572-9e0f-659a08b4b9e9.jpg)
 
 ### Services
-The service layer is used to provide loose coupling and 
+The service layer is used to provide loose coupling and contains the business logic of this app.
 
+![services](https://user-images.githubusercontent.com/62856922/189175634-62ed8c5d-5670-43b3-84e3-8645a96daac2.jpg)
 
 
 
