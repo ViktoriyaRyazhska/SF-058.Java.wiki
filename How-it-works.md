@@ -1,5 +1,13 @@
 The SportsHub Portal application is a Desktop application build with Spring Boot framework and Angular, following the REST principles. It works in all modern browsers and is suitable as mobile application as well. 
 
+SportsHub uses MVC pattern for separation between the software's business logic and display.
+
+  Model: Manages data and business logic
+  View: Handles layout and display
+  Controller: Routes commands to the model and view parts
+
+###Entities
+
 ## Users
 * ADMIN
 * USER
@@ -43,6 +51,16 @@ Admins are able to:
 Here is an image of Entities diagram:
 
 ![entitiesrelation](https://user-images.githubusercontent.com/62856922/189142844-158cc16e-7219-4f50-9564-6e1a2923008d.jpg)
+
+###CONTROLLER 
+
+There are 3 controllers in the project, each responsible for the above-mentioned entities as demonstrated in the image:
+
+
+![controllers](https://user-images.githubusercontent.com/62856922/189144593-eb4fde2e-0764-4ed8-8f0b-91f94676ea47.png)
+
+
+
 
 
 
